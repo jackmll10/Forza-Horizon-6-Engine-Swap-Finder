@@ -16,3 +16,8 @@ Wähle einfach deinen Lieblingsmotor (wie den legendären **2JZ** oder den kreis
 1. Installiere **Python** aus dem Microsoft Store (falls du es noch nicht hast).
 2. Lade die Datei `engine_finder.py` hier von GitHub herunter.
 3. **Einfach starten:** Mach einfach einen **Doppelklick** auf die Datei `engine_finder.py` – das Tool öffnet sich sofort von alleine!
+
+## 💡 Ideen & Fehler melden
+
+Du hast einen fehlenden Motor gefunden oder das Tool stürzt ab? 
+Klicke oben auf den Reiter **"Issues"** und erstelle ein neues Ticket! Ich lese mir alles durch und baue eure Wünsche in die nächste Version ein.
